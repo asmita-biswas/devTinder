@@ -1,8 +1,20 @@
 - Create Repo
-Initialise the repo
+- Initialise the repo
 - node modules, package.json, package-lock.json
 - Create a server
 - Listen to port 7777
 - Write Request Handlers for /test /hello
 - Install Nodemon
 - Update scripts inside package.json
+- WHat are dependencies
+- WHat is the use of -g while npm install
+- Difference between caret and tilde
+- Initialise Git
+- .hitignore
+- Create a remote repo on github
+- Push all codde to remote origin
+- Play with routes and route extension ex /hello, /, hello/2, /xyz
+- order of the routes matter a lot
+- Install Postman APP and make a workspace/collection -> test API call
+- Write logic to handle GET PUT POST PATCH DELETE API call and test in POSTMAN/BRUNO
+

@@ -11,6 +11,16 @@ app.use("/test", (req, res) => {
     res.send('Hello World from Express Server Test Route');
 });
 
+app.get("/user", (req, res) => {
+    res.send({
+        firstName: "Asmita",
+        lastName: "Biswas"
+    });
+});
+app.post("/user", (req, res) => {
+    res.send("Data Successfully Posted");
+});
+
 app.use("/dashboard", (req, res) => {
     res.send('Hello World from Express Server Dashboard Route');
 });
