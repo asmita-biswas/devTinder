@@ -1,0 +1,21 @@
+const express = require('express');
+
+const app = express();
+
+//always prints Hello World from Express Server when we hit the server no matter what route we hit
+// app.use((req,res)=>{
+//     res.send('Hello World from Express Server');
+// });
+
+app.use("/test", (req, res) => {
+    res.send('Hello World from Express Server Test Route');
+});
+
+app.use("/dashboard", (req, res) => {
+    res.send('Hello World from Express Server Dashboard Route');
+});
+
+
+app.listen(3000, ()=>{
+    console.log('Server is running on port 3000');
+});
