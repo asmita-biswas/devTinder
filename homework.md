@@ -17,4 +17,7 @@
 - order of the routes matter a lot
 - Install Postman APP and make a workspace/collection -> test API call
 - Write logic to handle GET PUT POST PATCH DELETE API call and test in POSTMAN/BRUNO
+- WHat is Middleware
+- How Express JS basically handles the request behind the scenes
+ 
 
